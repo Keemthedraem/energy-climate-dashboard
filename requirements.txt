@@ -3,4 +3,4 @@ numpy>=1.24
 matplotlib>=3.7
 plotly>=5.18
 dash>=2.16
-jupyter>=1.0   # only needed to open the analysis notebook
+gunicorn>=21.2
