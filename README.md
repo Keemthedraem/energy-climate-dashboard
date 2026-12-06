@@ -1,6 +1,7 @@
 # Global Energy & Climate Dashboard
 
 **Python · Pandas · Matplotlib · Plotly Dash**
+**🔗 Live demo:** https://energy-climate-dashboard.onrender.com/ *(free hosting: may take ~1 min to wake up on first visit)*
 
 This project looks at global energy-consumption trends from 1965 to 2024 next to climate indicators: CO₂ emissions, carbon intensity and warming. The results come together in an interactive Dash dashboard that tells a data-driven sustainability story.
 
